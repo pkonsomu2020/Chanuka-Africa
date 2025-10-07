@@ -1,0 +1,21 @@
+{
+  "name": "Chanuka Africa",
+  "short_name": "Chanuka",
+  "description": "Empowering youth and communities through Jijue, Jijenge, and Jiinue — Chanuka Africa: Wake up and lead change.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#378ecc",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+@import "tailwindcss";   
+
+html, body { overflow-x: hidden; }
+
+@font-face {
+  font-family: 'Gilroy';
+  src:
+    url('/fonts/Gilroy-Light.woff2') format('woff2'),
+    url('/fonts/Gilroy-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src:
+    url('/fonts/Gilroy-ExtraBold.woff2') format('woff2'),
+    url('/fonts/Gilroy-ExtraBold.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-family-sans);  
+  }
+}
+
+
+/* Tailwind v4 Theme Configuration */
+@theme {
+  /* Custom Colors */
+  --color-primary: #378ecc; 
+  --color-surface: #ffffff;
+  --color-onSurface: #ffffff;
+  --color-backdrop: rgb(0 0 0 / 0.6);
+  --color-nav: rgb(0 0 0 / 0.9);
+  
+  /* Font Families */
+  --font-family-sans: 'Gilroy', ui-sans-serif, system-ui, sans-serif;
+  --font-family-heading: 'Gilroy', ui-sans-serif, system-ui, sans-serif;
+
+  /* Responsive Typography Scale */
+  
+  /* H1 Sizes */
+  --font-size-h1-mobile: 2rem;
+  --line-height-h1-mobile: 1.2;
+  --font-size-h1-tablet: 2.5rem;
+  --line-height-h1-tablet: 1.2;
+  --font-size-h1-desktop: 2.8rem;
+  --line-height-h1-desktop: 1.1;
+  --font-size-h1-large: 3rem;
+  --line-height-h1-large: 1.1;
+  
+  /* H2 Sizes */
+  --font-size-h2-mobile: 1.5rem;
+  --line-height-h2-mobile: 1.3;
+  --font-size-h2-tablet: 1.875rem;
+  --line-height-h2-tablet: 1.3;
+  --font-size-h2-desktop: 2.25rem;
+  --line-height-h2-desktop: 1.2;
+  --font-size-h2-large: 2.75rem;
+  --line-height-h2-large: 1.2;
+  
+  /* H3 Sizes */
+  --font-size-h3-mobile: 1.25rem;
+  --line-height-h3-mobile: 1.4;
+  --font-size-h3-tablet: 1.5rem;
+  --line-height-h3-tablet: 1.4;
+  --font-size-h3-desktop: 1.2;
+  --line-height-h3-desktop: 1.3;
+  --font-size-h3-large: 1.3rem;
+  --line-height-h3-large: 1.3;
+  
+  /* Paragraph Sizes */
+  --font-size-p-mobile: 1rem;
+  --line-height-p-mobile: 1.6;
+  --font-size-p-tablet: 1.125rem;
+  --line-height-p-tablet: 1.6;
+  --font-size-p-desktop: 1.15rem;
+  --line-height-p-desktop: 1.7;
+  --font-size-p-large: 1.1rem;
+  --line-height-p-large: 1.7;
+  
+  /* Lead Text (larger paragraphs) */
+  --font-size-lead-mobile: 1.125rem;
+  --line-height-lead-mobile: 1.6;
+  --font-size-lead-tablet: 1.25rem;
+  --line-height-lead-tablet: 1.6;
+  --font-size-lead-desktop: 1rem;
+  --line-height-lead-desktop: 1.7;
+  --font-size-lead-large: 1.19rem;
+  --line-height-lead-large: 1.4;
+  
+  /* Small Text (links, captions) */
+  --font-size-small-mobile: 0.875rem;
+  --line-height-small-mobile: 1.5;
+  --font-size-small-tablet: 0.9375rem;
+  --line-height-small-tablet: 1.5;
+  --font-size-small-desktop: 0.8rem;
+  --line-height-small-desktop: 1.6;
+  --font-size-small-large: 1rem;
+  --line-height-small-large: 1.6;
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #378ecc 100%);
+  transition: all 0.3s ease;
+}
+
+.btn-primary-gradient:hover {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #5a67d8 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(55, 142, 204, 0.25);
+}
+
+.arrow-gradient {
+  background: linear-gradient(to right, #5a67d8, #378ecc);
+}
+
+/* Responsive Typography Classes */
+
+/* H1 Responsive */
+.text-h1-responsive {
+  font-size: var(--font-size-h1-mobile);
+  line-height: var(--line-height-h1-mobile);
+  font-weight: 800;
+}
+
+@media (min-width: 640px) {
+  .text-h1-responsive {
+    font-size: var(--font-size-h1-tablet);
+    line-height: var(--line-height-h1-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-h1-responsive {
+    font-size: var(--font-size-h1-desktop);
+    line-height: var(--line-height-h1-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h1-responsive {
+    font-size: var(--font-size-h1-large);
+    line-height: var(--line-height-h1-large);
+  }
+}
+
+/* H2 Responsive */
+.text-h2-responsive {
+  font-size: var(--font-size-h2-mobile);
+  line-height: var(--line-height-h2-mobile);
+  font-weight: 800;
+}
+
+@media (min-width: 640px) {
+  .text-h2-responsive {
+    font-size: var(--font-size-h2-tablet);
+    line-height: var(--line-height-h2-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-h2-responsive {
+    font-size: var(--font-size-h2-desktop);
+    line-height: var(--line-height-h2-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h2-responsive {
+    font-size: var(--font-size-h2-large);
+    line-height: var(--line-height-h2-large);
+  }
+}
+
+/* H3 Responsive */
+.text-h3-responsive {
+  font-size: var(--font-size-h3-mobile);
+  line-height: var(--line-height-h3-mobile);
+  font-weight: 800;
+}
+
+@media (min-width: 640px) {
+  .text-h3-responsive {
+    font-size: var(--font-size-h3-tablet);
+    line-height: var(--line-height-h3-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-h3-responsive {
+    font-size: var(--font-size-h3-desktop);
+    line-height: var(--line-height-h3-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h3-responsive {
+    font-size: var(--font-size-h3-large);
+    line-height: var(--line-height-h3-large);
+  }
+}
+
+/* Paragraph Responsive */
+.text-p-responsive {
+  font-size: var(--font-size-p-mobile);
+  line-height: var(--line-height-p-mobile);
+  font-weight: 300;
+}
+
+@media (min-width: 640px) {
+  .text-p-responsive {
+    font-size: var(--font-size-p-tablet);
+    line-height: var(--line-height-p-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-p-responsive {
+    font-size: var(--font-size-p-desktop);
+    line-height: var(--line-height-p-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-p-responsive {
+    font-size: var(--font-size-p-large);
+    line-height: var(--line-height-p-large);
+  }
+}
+
+/* Lead Text Responsive */
+.text-lead-responsive {
+  font-size: var(--font-size-lead-mobile);
+  line-height: var(--line-height-lead-mobile);
+  font-weight: 300;
+}
+
+@media (min-width: 640px) {
+  .text-lead-responsive {
+    font-size: var(--font-size-lead-tablet);
+    line-height: var(--line-height-lead-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-lead-responsive {
+    font-size: var(--font-size-lead-desktop);
+    line-height: var(--line-height-lead-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-lead-responsive {
+    font-size: var(--font-size-lead-large);
+    line-height: var(--line-height-lead-large);
+  }
+}
+
+/* Small Text Responsive (links, captions, etc.) */
+.text-small-responsive {
+  font-size: var(--font-size-small-mobile);
+  line-height: var(--line-height-small-mobile);
+  font-weight: 400;
+}
+
+@media (min-width: 640px) {
+  .text-small-responsive {
+    font-size: var(--font-size-small-tablet);
+    line-height: var(--line-height-small-tablet);
+  }
+}
+
+@media (min-width: 768px) {
+  .text-small-responsive {
+    font-size: var(--font-size-small-desktop);
+    line-height: var(--line-height-small-desktop);
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-small-responsive {
+    font-size: var(--font-size-small-large);
+    line-height: var(--line-height-small-large);
+  }
+}
