@@ -1,10 +1,17 @@
 import { motion as Motion } from 'framer-motion';
 import { Crown, DollarSign, Target, Users, Wrench, Megaphone, BookOpen, Lightbulb, User } from 'lucide-react';
 
+// Import leadership photos
+import obatOdhiamboPhoto from '../assets/Leadership/Obat Odhiambo.jpg';
+import joakimBabuPhoto from '../assets/Leadership/Joakim Babu.jpg';
+import lucyWangechiPhoto from '../assets/Leadership/Lucy Wangechi.jpg';
+import agnesKithinjiPhoto from '../assets/Leadership/Agnes Kithinji.jpg';
+
 const leadership = [
   {
     name: "Odhiambo Obat",
     position: "CEO/Founder",
+    photo: obatOdhiamboPhoto,
     icon: Crown,
     color: "from-yellow-500 to-yellow-600",
     description: "Visionary leader driving Chanuka's mission of empowerment and transformation."
@@ -36,18 +43,21 @@ const directors = [
   {
     name: "Joakim Babu",
     position: "Director of Agriculture",
+    photo: joakimBabuPhoto,
     icon: Wrench,
     color: "from-green-500 to-green-600"
   },
   {
-    name: "Lucy Wangeci", 
+    name: "Lucy Wangechi", 
     position: "Director of Marketing",
+    photo: lucyWangechiPhoto,
     icon: Megaphone,
     color: "from-pink-500 to-pink-600"
   },
   {
     name: "Agnes Kithinji",
     position: "Director of Curriculum Development",
+    photo: agnesKithinjiPhoto,
     icon: BookOpen,
     color: "from-indigo-500 to-indigo-600"
   },
@@ -127,23 +137,41 @@ export default function TeamSection() {
                 variants={fadeInUp}
                 className="group"
               >
-                <div className="bg-surface/60 backdrop-blur-sm border border-surface/20 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 text-center">
+                <div className="text-center group">
                   
-                  {/* Avatar Placeholder */}
-                  <div className={`inline-flex p-4 rounded-2xl bg-gradient-to-r ${leader.color} mb-4 group-hover:scale-110 transition-transform duration-300`}>
-                    <leader.icon className="w-8 h-8 text-white" />
-                  </div>
+                  {/* Blue Square with Full Photo Coverage */}
+                  {leader.photo ? (
+                    <div className="bg-primary rounded-2xl p-0 mb-4 w-48 h-48 mx-auto">
+                      <img
+                        src={leader.photo}
+                        alt={leader.name}
+                        className={`w-full h-full rounded-2xl object-cover ${
+                          leader.name === "Odhiambo Obat" 
+                            ? "object-center" 
+                            : "object-center"
+                        }`}
+                        style={leader.name === "Odhiambo Obat" ? { 
+                          objectPosition: "center 3%",
+                          filter: "none",
+                          transform: "none",
+                          opacity: "1",
+                          mixBlendMode: "normal"
+                        } : {}}
+                      />
+                    </div>
+                  ) : (
+                    <div className="bg-primary rounded-2xl p-8 mb-4 w-48 h-48 mx-auto flex items-center justify-center">
+                      <leader.icon className="w-16 h-16 text-white" />
+                    </div>
+                  )}
                   
-                  <h4 className="text-lg font-heading text-on-surface mb-2">
+                  {/* Name and Role Outside Blue Square */}
+                  <h4 className="text-xl font-bold text-primary mb-2">
                     {leader.name}
                   </h4>
                   
-                  <p className="text-sm font-semibold text-primary mb-3">
+                  <p className="text-sm font-medium text-primary/80">
                     {leader.position}
-                  </p>
-                  
-                  <p className="text-xs text-on-surface/70 leading-relaxed">
-                    {leader.description}
                   </p>
                 </div>
               </Motion.div>
@@ -176,17 +204,29 @@ export default function TeamSection() {
                 variants={fadeInUp}
                 className="group"
               >
-                <div className="bg-surface/60 backdrop-blur-sm border border-surface/20 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div className="text-center group">
                   
-                  <div className={`inline-flex p-3 rounded-xl bg-gradient-to-r ${director.color} mb-4 group-hover:scale-110 transition-transform duration-300`}>
-                    <director.icon className="w-6 h-6 text-white" />
-                  </div>
+                  {/* Blue Square with Full Photo Coverage */}
+                  {director.photo ? (
+                    <div className="bg-primary rounded-2xl p-0 mb-4 w-40 h-40 mx-auto">
+                      <img
+                        src={director.photo}
+                        alt={director.name}
+                        className="w-full h-full rounded-2xl object-cover"
+                      />
+                    </div>
+                  ) : (
+                    <div className="bg-primary rounded-2xl p-6 mb-4 w-40 h-40 mx-auto flex items-center justify-center">
+                      <director.icon className="w-12 h-12 text-white" />
+                    </div>
+                  )}
                   
-                  <h4 className="text-base font-heading text-on-surface mb-2">
+                  {/* Name and Role Outside Blue Square */}
+                  <h4 className="text-lg font-bold text-primary mb-2">
                     {director.name}
                   </h4>
                   
-                  <p className="text-sm font-medium text-primary">
+                  <p className="text-sm font-medium text-primary/80">
                     {director.position}
                   </p>
                 </div>

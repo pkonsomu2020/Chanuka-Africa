@@ -59,7 +59,7 @@ export default function OverviewSection() {
       {/* section heading */}
       <div className="max-w-4xl mb-12 mx-auto text-center">
         <p className="mt-2 text-p-responsive text-on-surface/70 max-w-xl mx-auto">
-          <span className="text-primary font-bold">CHANUKA </span>means "Wake Up" — a call 
+          <span className="text-primary font-bold">CHANUKA </span>means "Be informed" — a call 
           to action aligned with our mission to empower individuals to awaken 
           and take charge of their lives. We equip our members through simple, 
           practical, and transformative programs, projects, and partnerships. <br></br>
