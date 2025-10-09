@@ -2,13 +2,22 @@ import { motion as Motion } from 'framer-motion';
 import { Crown, DollarSign, Target, Users, Wrench, Megaphone, BookOpen, Lightbulb, User } from 'lucide-react';
 
 // Import leadership photos
-import obatOdhiamboPhoto from '../assets/Leadership/Obat Odhiambo.jpg';
-import joakimBabuPhoto from '../assets/Leadership/Joakim Babu.jpg';
-import lucyWangechiPhoto from '../assets/Leadership/Lucy Wangechi.jpg';
-import agnesKithinjiPhoto from '../assets/Leadership/Agnes Kithinji.jpg';
-import estherKithinjiPhoto from '../assets/Leadership/Esther Kithinji.jpg';
-import gatwiriMukoroniaPhoto from '../assets/Leadership/Gatwiri Mukoronia.jpg';
-import jonathanMnjalaPhoto from '../assets/Leadership/Jonathan Mnjala.jpg';
+// import obatOdhiamboPhoto from '../assets/Leadership/Obat Odhiambo.jpg';
+// import joakimBabuPhoto from '../assets/Leadership/Joakim Babu.jpg';
+// import lucyWangechiPhoto from '../assets/Leadership/Lucy Wangechi.jpg';
+// import agnesKithinjiPhoto from '../assets/Leadership/Agnes Kithinji.jpg';
+// import estherKithinjiPhoto from '../assets/Leadership/Esther Kithinji.jpg';
+// import gatwiriMukoroniaPhoto from '../assets/Leadership/Gatwiri Mukoronia.jpg';
+// import jonathanMnjalaPhoto from '../assets/Leadership/Jonathan Mnjala.jpg';
+
+// Leadership photos from public folder
+const obatOdhiamboPhoto = '/Leadership/Obat Odhiambo.jpg';
+const joakimBabuPhoto = '/Leadership/Joakim Babu.jpg';
+const lucyWangechiPhoto = '/Leadership/Lucy Wangechi.jpg';
+const agnesKithinjiPhoto = '/Leadership/Agnes Kithinji.jpg';
+const estherKithinjiPhoto = '/Leadership/Esther Kithinji.jpg';
+const gatwiriMukoroniaPhoto = '/Leadership/Gatwiri Mukoronia.jpg';
+const jonathanMnjalaPhoto = '/Leadership/Jonathan Mnjala.jpg';
 
 const leadership = [
   {
