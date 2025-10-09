@@ -121,9 +121,7 @@ export default function Navbar() {
           </button>
         </div>
 
-        <div className={`flex flex-col items-start pl-8 space-y-6 text-base font-light ${
-          isProgramsPage ? 'text-primary' : 'text-white'
-        }`}>
+        <div className="flex flex-col items-start pl-8 space-y-6 text-base font-light text-black">
           {[
             ['/', 'Home'],
             ['/about', 'About'],
@@ -134,11 +132,7 @@ export default function Navbar() {
               key={to}
               to={to}
               onClick={() => setIsOpen(false)}
-              className={`transition ${
-                isProgramsPage 
-                  ? 'hover:text-primary/80' 
-                  : 'hover:text-primary'
-              }`}
+              className="transition hover:text-primary"
             >
               {label}
             </Link>

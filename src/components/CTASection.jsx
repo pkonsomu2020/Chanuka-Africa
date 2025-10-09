@@ -39,7 +39,7 @@ export default function CTASection() {
           className="text-center mb-16"
         >
           <h2 className="text-h2-responsive font-heading text-white mb-6">
-            Ready to <span className="text-yellow-300">Wake Up</span> and Lead Change?
+            Ready to <span className="text-yellow-300">Be Informed</span> and Lead Change?
           </h2>
           <p className="text-p-responsive text-white/90 max-w-3xl mx-auto mb-8">
             Join thousands of individuals who have transformed their lives through our 

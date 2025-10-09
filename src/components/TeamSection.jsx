@@ -6,6 +6,9 @@ import obatOdhiamboPhoto from '../assets/Leadership/Obat Odhiambo.jpg';
 import joakimBabuPhoto from '../assets/Leadership/Joakim Babu.jpg';
 import lucyWangechiPhoto from '../assets/Leadership/Lucy Wangechi.jpg';
 import agnesKithinjiPhoto from '../assets/Leadership/Agnes Kithinji.jpg';
+import estherKithinjiPhoto from '../assets/Leadership/Esther Kithinji.jpg';
+import gatwiriMukoroniaPhoto from '../assets/Leadership/Gatwiri Mukoronia.jpg';
+import jonathanMnjalaPhoto from '../assets/Leadership/Jonathan Mnjala.jpg';
 
 const leadership = [
   {
@@ -24,8 +27,9 @@ const leadership = [
     description: "Ensuring financial sustainability and strategic resource management."
   },
   {
-    name: "Jonathan Chola",
+    name: "Jonathan Mnjala",
     position: "Chief Strategic Officer",
+    photo: jonathanMnjalaPhoto,
     icon: Target,
     color: "from-blue-500 to-blue-600", 
     description: "Developing strategic partnerships and long-term organizational vision."
@@ -33,6 +37,7 @@ const leadership = [
   {
     name: "Esther Kithinji",
     position: "Chief of Staff",
+    photo: estherKithinjiPhoto,
     icon: Users,
     color: "from-purple-500 to-purple-600",
     description: "Coordinating operations and ensuring organizational excellence."
@@ -64,6 +69,7 @@ const directors = [
   {
     name: "Gatwiri Mukoronia",
     position: "Director of Programs", 
+    photo: gatwiriMukoroniaPhoto,
     icon: Lightbulb,
     color: "from-orange-500 to-orange-600"
   }
@@ -91,7 +97,7 @@ const staggerContainer = {
 
 export default function TeamSection() {
   return (
-    <section className="relative py-20 bg-gradient-to-br from-primary/5 via-surface to-primary/10">
+    <section className="relative py-20 bg-gradient-to-br from-[#f7f9fb] to-[#ffffff] isolate">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-16">
         
         {/* Section Header */}
@@ -141,26 +147,27 @@ export default function TeamSection() {
                   
                   {/* Blue Square with Full Photo Coverage */}
                   {leader.photo ? (
-                    <div className="bg-primary rounded-2xl p-0 mb-4 w-48 h-48 mx-auto">
+                    <div className="bg-white rounded-2xl overflow-hidden mb-4 w-48 h-48 mx-auto shadow-sm">
                       <img
                         src={leader.photo}
                         alt={leader.name}
-                        className={`w-full h-full rounded-2xl object-cover ${
-                          leader.name === "Odhiambo Obat" 
-                            ? "object-center" 
-                            : "object-center"
-                        }`}
-                        style={leader.name === "Odhiambo Obat" ? { 
-                          objectPosition: "center 3%",
+                        className="w-full h-full rounded-2xl object-cover object-center"
+                        style={{ 
+                          objectPosition: leader.name === "Odhiambo Obat" ? "center 3%" : "center center",
                           filter: "none",
-                          transform: "none",
+                          transform: "translateZ(0)",
                           opacity: "1",
-                          mixBlendMode: "normal"
-                        } : {}}
+                          mixBlendMode: "normal",
+                          imageRendering: "smooth",
+                          backfaceVisibility: "hidden",
+                          WebkitBackfaceVisibility: "hidden",
+                          WebkitTransform: "translateZ(0)",
+                          msInterpolationMode: "bicubic"
+                        }}
                       />
                     </div>
                   ) : (
-                    <div className="bg-primary rounded-2xl p-8 mb-4 w-48 h-48 mx-auto flex items-center justify-center">
+                    <div className="bg-primary rounded-2xl p-8 mb-4 w-48 h-48 mx-auto flex items-center justify-center shadow-sm">
                       <leader.icon className="w-16 h-16 text-white" />
                     </div>
                   )}
@@ -208,15 +215,27 @@ export default function TeamSection() {
                   
                   {/* Blue Square with Full Photo Coverage */}
                   {director.photo ? (
-                    <div className="bg-primary rounded-2xl p-0 mb-4 w-40 h-40 mx-auto">
+                    <div className="bg-white rounded-2xl overflow-hidden mb-4 w-40 h-40 mx-auto shadow-sm">
                       <img
                         src={director.photo}
                         alt={director.name}
-                        className="w-full h-full rounded-2xl object-cover"
+                        className="w-full h-full rounded-2xl object-cover object-center"
+                        style={{ 
+                          objectPosition: "center center",
+                          filter: "none",
+                          transform: "translateZ(0)",
+                          opacity: "1",
+                          mixBlendMode: "normal",
+                          imageRendering: "smooth",
+                          backfaceVisibility: "hidden",
+                          WebkitBackfaceVisibility: "hidden",
+                          WebkitTransform: "translateZ(0)",
+                          msInterpolationMode: "bicubic"
+                        }}
                       />
                     </div>
                   ) : (
-                    <div className="bg-primary rounded-2xl p-6 mb-4 w-40 h-40 mx-auto flex items-center justify-center">
+                    <div className="bg-primary rounded-2xl p-6 mb-4 w-40 h-40 mx-auto flex items-center justify-center shadow-sm">
                       <director.icon className="w-12 h-12 text-white" />
                     </div>
                   )}
