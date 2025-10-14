@@ -16,7 +16,6 @@ const joakimBabuPhoto = '/Leadership/Joakim Babu.jpg';
 const lucyWangechiPhoto = '/Leadership/Lucy Wangechi.jpg';
 const agnesKithinjiPhoto = '/Leadership/Agnes Kithinji.jpg';
 const estherKithinjiPhoto = '/Leadership/Esther Kithinji.jpg';
-const gatwiriMukoroniaPhoto = '/Leadership/Gatwiri Mukoronia.jpg';
 const jonathanMnjalaPhoto = '/Leadership/Jonathan Mnjala.jpg';
 
 const leadership = [
@@ -27,13 +26,6 @@ const leadership = [
     icon: Crown,
     color: "from-yellow-500 to-yellow-600",
     description: "Visionary leader driving Chanuka's mission of empowerment and transformation."
-  },
-  {
-    name: "Billy Msagha",
-    position: "Chief Financial Officer", 
-    icon: DollarSign,
-    color: "from-green-500 to-green-600",
-    description: "Ensuring financial sustainability and strategic resource management."
   },
   {
     name: "Jonathan Mnjala",
@@ -75,13 +67,6 @@ const directors = [
     icon: BookOpen,
     color: "from-indigo-500 to-indigo-600"
   },
-  {
-    name: "Gatwiri Mukoronia",
-    position: "Director of Programs", 
-    photo: gatwiriMukoroniaPhoto,
-    icon: Lightbulb,
-    color: "from-orange-500 to-orange-600"
-  }
 ];
 
 const members = [
