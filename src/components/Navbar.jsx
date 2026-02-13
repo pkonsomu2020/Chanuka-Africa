@@ -10,8 +10,10 @@ export default function Navbar() {
   const lastScrollY = useRef(0);
   const location = useLocation();
   
-  // Check if current page is Programs
+  // Check current page for styling
   const isProgramsPage = location.pathname === '/programs';
+  const isRegisterPage = location.pathname === '/register';
+  const isLightPage = isProgramsPage || isRegisterPage;
 
   /* ──────────  scroll behaviour  ────────── */
   useEffect(() => {
@@ -49,20 +51,20 @@ export default function Navbar() {
           ${showNavbar ? 'translate-y-0' : '-translate-y-full'}`}
       >
         {/* logo */}
-        <div className="flex items-center relative w-28 md:w-36 h-12 md:h-16 transition-all duration-500">
+        <Link to="/" className="flex items-center relative w-28 md:w-36 h-12 md:h-16 transition-all duration-500">
           <img
             src={logo}
-            alt="Logo"
+            alt="Chanuka Africa Logo"
             className={`w-full h-auto object-contain transition-all duration-500
               ${isScrolled ? 'scale-90 opacity-90' : 'scale-100 opacity-100'}`}
           />
-        </div>
+        </Link>
 
         {/* desktop links */}
         <div
           className={`hidden md:flex space-x-10 font-light tracking-wide transition-all
             ${isScrolled ? 'text-sm' : 'text-base'}
-            ${isProgramsPage ? 'text-primary' : 'text-white'}`}
+            ${isLightPage ? 'text-primary' : 'text-white'}`}
         >
           {[
             ['/', 'Home'],
@@ -74,14 +76,28 @@ export default function Navbar() {
               key={to} 
               to={to} 
               className={`transition ${
-                isProgramsPage 
+                isLightPage 
                   ? 'hover:text-primary/80' 
                   : 'hover:text-primary'
-              }`}
+              } ${location.pathname === to ? 'text-primary font-semibold' : ''}`}
             >
               {label}
             </Link>
           ))}
+          
+          {/* Register Button */}
+          <Link 
+            to="/register"
+            className={`px-4 py-2 rounded-lg font-medium transition-all duration-300 ${
+              isRegisterPage
+                ? 'bg-primary/20 text-primary border border-primary'
+                : isLightPage 
+                  ? 'bg-primary text-surface hover:bg-primary/90' 
+                  : 'bg-primary text-surface hover:bg-primary/90 hover:scale-105'
+            }`}
+          >
+            Register
+          </Link>
         </div>
 
         {/* mobile menu toggle */}
@@ -93,11 +109,11 @@ export default function Navbar() {
           >
             {isOpen ? (
               <X className={`w-6 h-6 transition-colors ${
-                isProgramsPage ? 'text-primary' : 'text-white'
+                isLightPage ? 'text-primary' : 'text-white'
               }`} />
             ) : (
               <Menu className={`w-6 h-6 transition-colors ${
-                isProgramsPage ? 'text-primary' : 'text-white'
+                isLightPage ? 'text-primary' : 'text-white'
               }`} />
             )}
           </button>
@@ -132,11 +148,26 @@ export default function Navbar() {
               key={to}
               to={to}
               onClick={() => setIsOpen(false)}
-              className="transition hover:text-primary"
+              className={`transition hover:text-primary ${
+                location.pathname === to ? 'text-primary font-semibold' : ''
+              }`}
             >
               {label}
             </Link>
           ))}
+          
+          {/* Mobile Register Button */}
+          <Link
+            to="/register"
+            onClick={() => setIsOpen(false)}
+            className={`px-6 py-3 rounded-lg font-medium transition-all duration-300 mt-4 ${
+              isRegisterPage
+                ? 'bg-primary/20 text-primary border border-primary'
+                : 'bg-primary text-surface hover:bg-primary/90'
+            }`}
+          >
+            {isRegisterPage ? 'Current Page' : 'Register Now'}
+          </Link>
         </div>
       </div>
 

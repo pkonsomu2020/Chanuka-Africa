@@ -56,19 +56,34 @@ export default function Hero({ images = defaultImages, intervalMs = 4000 }) {
           Awaken your potential, everything you need is within reach. Act now and make a difference where you are.
         </Motion.p>
 
-        <Motion.a
-          href="#learn-more"
+        <Motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 1 }}
-          className="mt-6 inline-flex items-center gap-2 rounded-[8px] px-6 py-3 font-heading text-small-responsive font-semibold text-surface btn-primary-gradient group"
+          className="mt-6 flex flex-col sm:flex-row gap-4"
         >
-          Learn How
-          <span className="relative p-1">
-            <span className="absolute inset-0 rounded-full bg-white/20 scale-0 transition-all duration-300 group-hover:scale-100" />
-            <ArrowRight className="w-4 h-4 relative z-10" />
-          </span>
-        </Motion.a>
+          <a
+            href="#learn-more"
+            className="inline-flex items-center gap-2 rounded-[8px] px-6 py-3 font-heading text-small-responsive font-semibold text-surface btn-primary-gradient group"
+          >
+            Learn How
+            <span className="relative p-1">
+              <span className="absolute inset-0 rounded-full bg-white/20 scale-0 transition-all duration-300 group-hover:scale-100" />
+              <ArrowRight className="w-4 h-4 relative z-10" />
+            </span>
+          </a>
+          
+          <a
+            href="/register"
+            className="inline-flex items-center gap-2 rounded-[8px] px-6 py-3 font-heading text-small-responsive font-semibold text-primary bg-surface/90 backdrop-blur-sm hover:bg-surface hover:scale-105 transition-all duration-300 group"
+          >
+            Join Us Today
+            <span className="relative p-1">
+              <span className="absolute inset-0 rounded-full bg-primary/20 scale-0 transition-all duration-300 group-hover:scale-100" />
+              <ArrowRight className="w-4 h-4 relative z-10" />
+            </span>
+          </a>
+        </Motion.div>
       </div>
     </section>
   );

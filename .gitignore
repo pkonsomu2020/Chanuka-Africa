@@ -27,3 +27,98 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment variables and sensitive configuration
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+backend/.env.local
+backend/.env.production
+backend_PRODUCTION/.env
+backend_PRODUCTION/.env.production
+
+# Production backend directory (contains production configs)
+backend_PRODUCTION/
+
+# Database files
+*.db
+*.sqlite3
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Django
+backend/media/
+backend/static/
+backend/staticfiles/
+backend/logs/
+*.log
+
+# Uploaded files and certificates
+media/
+certificates/
+uploads/
+
+# Secret keys and credentials
+secret_key.txt
+credentials.json
+service-account.json
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.cert
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+*.dump
+
+# Database documentation (contains sensitive info)
+backend/DATABASE_DOCUMENTATION.md
+backend/database_docs.txt
+backend/db_structure.md
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp

@@ -47,13 +47,19 @@ export default function CTASection() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-primary px-8 py-4 rounded-xl font-heading font-bold hover:scale-105 transition-all duration-300 flex items-center justify-center space-x-2">
-              <span>Get Started</span>
+            <a 
+              href="/register"
+              className="bg-white text-primary px-8 py-4 rounded-xl font-heading font-bold hover:scale-105 transition-all duration-300 flex items-center justify-center space-x-2"
+            >
+              <span>Join Chanuka</span>
               <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="border-2 border-white text-white px-8 py-4 rounded-xl font-heading font-semibold hover:bg-white hover:text-primary transition-all duration-300">
+            </a>
+            <a 
+              href="/programs"
+              className="border-2 border-white text-white px-8 py-4 rounded-xl font-heading font-semibold hover:bg-white hover:text-primary transition-all duration-300"
+            >
               Learn More
-            </button>
+            </a>
           </div>
         </Motion.div>
 
@@ -75,9 +81,12 @@ export default function CTASection() {
               </div>
               <h3 className="text-lg font-heading text-white mb-2">Join a Program</h3>
               <p className="text-sm text-white/80 mb-4">Start your journey with Jijue, Jijenge, or Jiinue</p>
-              <button className="text-sm font-medium text-yellow-300 hover:text-yellow-200 transition-colors">
-                Explore Programs →
-              </button>
+              <a 
+                href="/register"
+                className="text-sm font-medium text-yellow-300 hover:text-yellow-200 transition-colors"
+              >
+                Join Now →
+              </a>
             </div>
           </Motion.div>
 
@@ -175,9 +184,12 @@ export default function CTASection() {
           </div>
 
           <div className="text-center mt-8">
-            <button className="bg-white text-primary px-8 py-4 rounded-xl font-heading font-bold hover:scale-105 transition-all duration-300">
+            <a 
+              href="/contact"
+              className="bg-white text-primary px-8 py-4 rounded-xl font-heading font-bold hover:scale-105 transition-all duration-300 inline-block"
+            >
               Contact Us Today
-            </button>
+            </a>
           </div>
         </Motion.div>
       </div>
